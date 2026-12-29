@@ -2,6 +2,10 @@
 
 All notable changes to the Ari2018 family are recorded here, the most recent first. The entry "2026-11: family repository" records the creation of this repository. The sections after it hold the changelogs of the 2 former repositories. They keep every entry, fact, date, count and commit reference, with the wording edited for style and the headings moved 2 levels down.
 
+## 2026-12-29. Improvements by eulari
+
+eulari improved 5 Duration records at 40 customers, 1 in TDVRP and 4 in TDVRPTW. All kept 7 routes. AI coding agents wrote and ran the solver. Both exact checker backends agreed on the costs and route timings. [Issue #1](https://github.com/ANR-MAMUT/MAMUT-routing-Ari2018/issues/1) · [Verification record](contributions/2026-12-29-issue-1.json)
+
 ## 2026-12-21. Duration optimality proofs
 
 Kayros 2.0.0.dev0 (revision `cb9cdb3`) supplied optimality proofs for 40 Duration records in edition r1 under `td-binary64-exact-v1`. The standalone verifier checked every selected ledger. The 39 records with equal exact cost retain their routes and attribution. A strict decrease in the authoritative fraction changed 1 record. These differences are below 1e-12 benchmark time units.
