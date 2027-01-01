@@ -1,0 +1,26 @@
+{
+  "submission": "https://github.com/ANR-MAMUT/MAMUT-routing-Ari2018/pull/2",
+  "submitted_at": "2026-12-29T21:37:06Z",
+  "contributor": "ZeeLin Gopt",
+  "previous_commit": "42c4fe21829085139e1dd7502c8e86ec73095d2e",
+  "checker": "mamut-routing-lib 0.13.0",
+  "solutions": [
+    {
+      "path": "TDVRP/n=40/Ari-A1-pB-d70-w25.bks.Duration.json",
+      "previous": 2254.669999999999,
+      "accepted": 2253.5699999999997,
+      "old_routes": 7,
+      "routes": 7,
+      "unchanged": 3,
+      "previous_authors": "eulari",
+      "previous_sha256": "525741af125f892cf1417b2db432864508aadd17c1207e2760fe23890adfdae0",
+      "accepted_sha256": "a8c16eb1cd03a9950bb50bd380f3811b6fa02f40666a91b355d2d094934a558e",
+      "manifest_sha256": "3fd951cc30530e3186e19b65a1aa569b363efce49d35c831ee6e3374a5133181"
+    }
+  ],
+  "submission_commit": "e30b88da88d979cd0131e77016949df9ef191447",
+  "backends": [
+    "native",
+    "python"
+  ]
+}

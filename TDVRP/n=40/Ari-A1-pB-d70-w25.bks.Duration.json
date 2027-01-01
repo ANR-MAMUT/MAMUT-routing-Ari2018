@@ -2,38 +2,43 @@
     "instance_name": "Ari-A1-pB-d70-w25",
     "routes": [
         [1, 40],
-        [12, 11, 10, 25, 8, 33, 18],
-        [17, 9, 37, 36, 34, 6, 38],
-        [19, 30, 13, 22, 27, 14, 5, 2, 21],
+        [17, 9, 36, 37, 22, 34, 6],
+        [18, 33, 27, 14, 13, 30, 21],
         [24, 7],
-        [35, 15, 26, 4, 3, 32, 28, 23],
+        [35, 15, 26, 4, 3, 32, 28, 23, 12],
+        [38, 11, 10, 25, 8, 5, 2, 19],
         [39, 20, 31, 16, 29]
     ],
-    "cost": 2254.669999999999,
+    "cost": 2253.5699999999997,
     "metadata": {
-        "authors": "eulari",
-        "source": "AI coding agents wrote and ran the solver.",
-        "date": "2026-12-29",
-        "submission": "https://github.com/ANR-MAMUT/MAMUT-routing-Ari2018/issues/1",
-        "submission_sha256": "e26291933abfb9d28769d9ae2481bb57f11cde73eea4623f8d0abf7ab78d7750",
-        "previous_authors": "Florian Rascoussier (0nyr)",
-        "validated_cost": 2254.669999999999,
+        "method": "AI-assisted ruin and recreate with regret insertion, route reversals, exchange moves and departure-time search",
+        "seed": 98125,
+        "time_limit_s": 28.0,
+        "solver_version": "2",
+        "submitted_from": "a2a.sol",
+        "solver_report": {
+            "objective": "unspecified",
+            "encoding": "decimal-text",
+            "value": "2253.5699999999997"
+        },
+        "authors": "ZeeLin Gopt",
+        "validated_cost": 2253.5699999999997,
         "validated_num_routes": 7,
         "standard": {
             "profile": "td-binary64-exact-v1",
             "objective": "Duration",
             "num_routes": 7,
-            "routes_sha256": "8f9f6f72d7d3db41b2b26e8e93fd0bafb1e3b545ec7a7a3abcdb512803fc2ab5",
+            "routes_sha256": "b1e3da45b05f609cafffb825abe1349113a0a780ef251926edf42fb94f8a1257",
             "authoritative_cost": {
-                "numerator": "9916143527190853",
+                "numerator": "9911305676028641",
                 "denominator": "4398046511104"
             },
             "display_overflow": false,
             "evaluation": {
                 "checker": "mamut-routing-lib",
                 "backend": "cpp-gmp-compose",
-                "implementation_sha256": "2985cf3ce6dde6a5c91a85adfa5cdd962bd66e2adf6afe8618f0f1b1399793a5",
-                "runtime": "CPython 3.13.13",
+                "implementation_sha256": "b1eb4550c3a782b6278adb5d96435be3da5a0286cad92cb800509fec9038a7a7",
+                "runtime": "CPython 3.11.12",
                 "verification_status": "incumbent-verified"
             },
             "route_evaluations": [
@@ -49,7 +54,7 @@
                 },
                 {
                     "duration": {
-                        "numerator": "1699537113285919",
+                        "numerator": "1615798307714499",
                         "denominator": "4398046511104"
                     },
                     "departure_time": {
@@ -59,18 +64,8 @@
                 },
                 {
                     "duration": {
-                        "numerator": "773814293396193",
+                        "numerator": "834419374319207",
                         "denominator": "2199023255552"
-                    },
-                    "departure_time": {
-                        "numerator": "1065",
-                        "denominator": "1"
-                    }
-                },
-                {
-                    "duration": {
-                        "numerator": "260441319271301",
-                        "denominator": "549755813888"
                     },
                     "departure_time": {
                         "numerator": "1065",
@@ -89,7 +84,17 @@
                 },
                 {
                     "duration": {
-                        "numerator": "372129710420787",
+                        "numerator": "408776432974561",
+                        "denominator": "1099511627776"
+                    },
+                    "departure_time": {
+                        "numerator": "1065",
+                        "denominator": "1"
+                    }
+                },
+                {
+                    "duration": {
+                        "numerator": "473658614129623",
                         "denominator": "1099511627776"
                     },
                     "departure_time": {
@@ -111,7 +116,8 @@
             "specification": "mamut-routing/0.1",
             "benchmark_revision": "r1",
             "manifest_sha256": "3fd951cc30530e3186e19b65a1aa569b363efce49d35c831ee6e3374a5133181"
-        }
+        },
+        "date": "2026-12-29T21:30:59"
     },
     "objective_function": "Duration"
 }

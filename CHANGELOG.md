@@ -2,6 +2,10 @@
 
 All notable changes to the Ari2018 family are recorded here, the most recent first. The entry "2026-11: family repository" records the creation of this repository. The sections after it hold the changelogs of the 2 former repositories. They keep every entry, fact, date, count and commit reference, with the wording edited for style and the headings moved 2 levels down.
 
+## 2027-01-01. ZeeLin Gopt (PR #2)
+
+ZeeLin Gopt improved the TDVRP Duration record for `Ari-A1-pB-d70-w25` from 2,254.67 to 2,253.57 at 7 routes. [PR #2](https://github.com/ANR-MAMUT/MAMUT-routing-Ari2018/pull/2) · [Verification record](contributions/2027-01-01-pr-2.json)
+
 ## 2026-12-29. Improvements by eulari
 
 eulari improved 5 Duration records at 40 customers, 1 in TDVRP and 4 in TDVRPTW. All kept 7 routes. AI coding agents wrote and ran the solver. Both exact checker backends agreed on the costs and route timings. [Issue #1](https://github.com/ANR-MAMUT/MAMUT-routing-Ari2018/issues/1) · [Verification record](contributions/2026-12-29-issue-1.json)
